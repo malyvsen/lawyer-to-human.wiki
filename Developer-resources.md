@@ -12,6 +12,11 @@
 ### Frontend
 Things will appear here, hopefully :)
 
+### Datasets
+* [Extranet UJ](http://extranet.uj.edu.pl) - provides access to [legalis](https://legalis.pl) database of commented legal texts
+    1. Log in with USOSweb account
+    1. Search for sip.legalis.pl
+
 ### OCR
 * [Tesseract - pyimagesearch](https://www.pyimagesearch.com/2017/07/10/using-tesseract-ocr-python/)
 * [Paperless documentation](https://paperless.readthedocs.io/en/latest/) - uses tesseract internally
