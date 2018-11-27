@@ -29,3 +29,4 @@ Things will appear here, hopefully :)
 
 ### Legal
 * [Wikipedia - zastrzeżenia dotyczące pojęć prawnych](https://pl.wikipedia.org/wiki/Wikipedia:Zastrze%C5%BCenia_dotycz%C4%85ce_poj%C4%99%C4%87_prawnych) - would be good to provide a note like this on our website
+* [GitHub legal disclaimer](https://help.github.com/articles/licensing-a-repository/#disclaimer)
