@@ -4,7 +4,10 @@
 1. Upon receiving the document, the server passes it through OCR if needed
 1. The AI analyzes the text, highlighting important parts and generating a summary
 1. The server sends the result to the client
-1. The website parses the result and displays it in an interactive form - hovering the cursor over a sentence of the summary shows the part of the document that it was based on
+1. The website parses the result and displays it in an interactive form
+    * Hovering the cursor over a sentence of the summary shows the part of the document that it was based on
+    * A button can be clicked to listen to the document (or, better, the website cooperates with blindness aid browser add-ons)
+    * The text can easily be enlarged without obliterating the UI
 
 ## Links
 [Hackathon website](https://hackathon.miir.gov.pl/)
