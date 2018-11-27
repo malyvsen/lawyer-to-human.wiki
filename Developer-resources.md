@@ -1,10 +1,10 @@
 # lawyer-to-human developer resources
 ## Target functionality
-1. The user uploads a document to the website or just types in/pastes some text.
+1. The user uploads a document to the website or just types in/pastes some text
 1. Upon receiving the document, the server passes it through OCR if needed
 1. The AI analyzes the text, highlighting important parts and generating a summary
 1. The server sends the result to the client
-1. The website parses the result and displays it in an interactive form - hovering the cursor over a sentence of the summary shows the part of the document that it was derived from
+1. The website parses the result and displays it in an interactive form - hovering the cursor over a sentence of the summary shows the part of the document that it was based on
 
 ## Links
 [Hackathon website](https://hackathon.miir.gov.pl/)
