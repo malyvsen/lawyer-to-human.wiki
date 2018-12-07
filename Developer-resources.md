@@ -10,8 +10,8 @@
     * The text can easily be enlarged without obliterating the UI
 
 ## Links
-[Hackathon website](https://hackathon.miir.gov.pl/)
-[A very similar project, described](https://towardsdatascience.com/nlp-for-topic-modeling-summarization-of-legal-documents-8c89393b1534)
+* [Hackathon website](https://hackathon.miir.gov.pl/)
+* [A very similar project, described](https://towardsdatascience.com/nlp-for-topic-modeling-summarization-of-legal-documents-8c89393b1534)
 
 ### Frontend
 Things will appear here, hopefully :)
